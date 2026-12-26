@@ -46,5 +46,8 @@
   "bugs": {
     "url": "https://github.com/PrivateBin/PrivateBin/issues"
   },
-  "homepage": "https://privatebin.info/"
+  "homepage": "https://privatebin.info/",
+  "overrides": {
+    "color-convert": "npm:@unabandoned/color-convert@^3.3.0"
+  }
 }
