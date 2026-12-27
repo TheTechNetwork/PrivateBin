@@ -15,7 +15,7 @@
     "globals": "^17.15.1",
     "jsdom": "^31.3.0",
     "jsdom-global": "^3.0.2",
-    "mime-types": "^3.0.2",
+    "mime-types": "npm:@unabandoned/mime-types@^4.0.0",
     "mocha": "^12.0.3",
     "nyc": "^18.0.0"
   },
@@ -48,6 +48,8 @@
   },
   "homepage": "https://privatebin.info/",
   "overrides": {
-    "color-convert": "npm:@unabandoned/color-convert@^3.3.0"
+    "color-convert": "npm:@unabandoned/color-convert@^3.3.0",
+    "debug": "npm:@unabandoned/debug@^5.0.0",
+    "mime-types": "npm:@unabandoned/mime-types@^4.0.0"
   }
 }
